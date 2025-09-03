@@ -1,0 +1,3 @@
+.pixi/
+*.fasta
+__pycache__/

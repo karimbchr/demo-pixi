@@ -1,0 +1,12 @@
+[workspace]
+channels = ["conda-forge", "bioconda"]
+name = "demo-pixi"
+platforms = ["osx-64"]
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
+pandas = ">=2.3.2,<3"
+sl = ">=5.1,<6"
+seqtk = ">=1.5,<2"
